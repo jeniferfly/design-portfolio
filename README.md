@@ -67,5 +67,6 @@ I'd love to hear from you!
 
 <a href="https://www.linkedin.com/in/jeniferx/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="20" 
 alt="LinkedIn"></a>&nbsp;<a href="https://www.linkedin.com/in/jeniferx/">LinkedIn Profile</a> <br>
-✉️ [jszwejbka@gmail.com](mailto:jszwejbka@gmail.com) <br>
-🔗 [Connecting Ideas](https://connecting-ideas-gallery.netlify.app/)
+🔗 [Connecting Ideas](https://connecting-ideas-gallery.netlify.app/) <br>
+✉️ [jszwejbka@gmail.com](mailto:jszwejbka@gmail.com)
+
