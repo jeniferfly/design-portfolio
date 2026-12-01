@@ -58,7 +58,7 @@ This repository contains my professional resume and supporting portfolio materia
 🎮 [ECHO / SHIFT Game Design](https://echo-shift-experiment.netlify.app/)
 
 ### Brand Guidelines
-🔷 [Brand Guidelines](https://personal-brand-guidelines.netlify.app/)
+🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
 
 ### Website
 🌐 [Personal Website](https://jeniferszwejbka.com/) 
