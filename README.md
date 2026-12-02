@@ -40,13 +40,13 @@ This repository contains my professional resume and supporting portfolio materia
 🧬 [Creative Experiments & AI Lab](https://creative-studio-gallery.netlify.app/) <br>
 🖍️ [Illustration & Visual Storytelling](https://illustrations-gallery.netlify.app/) <br>
 💎 [Freelance & Independent Design](https://freelance-gallery.netlify.app/) <br>
-📡 [Internal Communications](https://internal-communications.netlify.app/)
+📡 [Internal Communications](https://internal-communications.netlify.app/) <br>
+🧭 [UX & Product Design](https://ux-product-design-portfolio.netlify.app/) 
 
 ### Featured Case Studies
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
 🎨 [Pinterest Internal Brand System](https://design-case-study.netlify.app/) <br>
 📌 [Pinterest Ads Manager Design](https://ads-manager-gallery.netlify.app/) <br>
-🧭 [UX & Product Design](https://ux-product-design-portfolio.netlify.app/) <br>
 🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/)
 
 
