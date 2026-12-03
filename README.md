@@ -47,7 +47,8 @@ This repository contains my professional resume and supporting portfolio materia
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
 🎨 [Pinterest Internal Brand System](https://design-case-study.netlify.app/) <br>
 📌 [Pinterest Ads Manager Design](https://ads-manager-gallery.netlify.app/) <br>
-🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/)
+🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) <br>
+🏗️ [Advertising Website Design](https://ads-website-redesign.netlify.app/)
 
 
 ### Brand Strategy
