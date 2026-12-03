@@ -50,7 +50,6 @@ This repository contains my professional resume and supporting portfolio materia
 🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) <br>
 🏗️ [Advertising Website Design](https://ads-website-redesign.netlify.app/)
 
-
 ### Brand Strategy
 🎯 [Sugar Bowl Ski Resort](https://brand-strategy-showcase.netlify.app/)
 
