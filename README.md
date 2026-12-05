@@ -41,7 +41,7 @@ This repository contains my professional resume and supporting portfolio materia
 🖍️ [Illustration & Visual Storytelling](https://illustrations-gallery.netlify.app/) <br>
 💎 [Freelance & Independent Design](https://freelance-gallery.netlify.app/) <br>
 📡 [Internal Communications](https://internal-communications.netlify.app/) <br>
-🧭 [UX & Product Design](https://ux-product-design-portfolio.netlify.app/) 
+🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
 
 ### Featured Case Studies
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
