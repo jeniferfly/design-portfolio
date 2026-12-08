@@ -49,7 +49,8 @@ This repository contains my professional resume and supporting portfolio materia
 🎨 [Pinterest Internal Brand System](https://design-case-study.netlify.app/) <br>
 📌 [Pinterest Ads Manager Design](https://ads-manager-gallery.netlify.app/) <br>
 🏗️ [Advertising Website Design](https://ads-website-redesign.netlify.app/) <br>
-🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) 
+🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) <br>
+🌊 [Wrok in Sync](https://work-in-sync.netlify.app/)
 
 ### Brand Strategy
 🎯 [Sugar Bowl Ski Resort](https://brand-strategy-showcase.netlify.app/)
