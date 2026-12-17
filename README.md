@@ -42,7 +42,9 @@ This repository contains my professional resume and supporting portfolio materia
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 💎 [Freelance & Independent Design](https://freelance-gallery.netlify.app/) <br>
 📡 [Internal Communications](https://internal-communications.netlify.app/) <br>
+👥 [Leadership by Design](https://leadership-by-design.netlify.app/) <br>
 🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
+
 
 ### Featured Case Studies
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
