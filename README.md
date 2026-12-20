@@ -39,12 +39,12 @@ This repository contains my professional resume and supporting portfolio materia
 ### Creative Studio
 🧬 [Creative Experiments & AI Lab](https://creative-studio-gallery.netlify.app/) <br>
 🖍️ [Illustration & Visual Storytelling](https://illustrations-gallery.netlify.app/) <br>
-🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 💎 [Freelance & Independent Design](https://freelance-gallery.netlify.app/) <br>
+🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
+🌱 [Performance Creative System](https://performance-creative.netlify.app/) <br>
 📡 [Internal Communications](https://internal-communications.netlify.app/) <br>
 👥 [Leadership by Design](https://leadership-by-design.netlify.app/) <br>
 🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
-
 
 ### Featured Case Studies
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
