@@ -53,6 +53,7 @@ This repository contains my professional resume and supporting portfolio materia
 💬 [Connecting Hiring Principles](https://connecting-hiring-principles.netlify.app/) <br>
 🏗️ [Advertising Website Design](https://ads-website-redesign.netlify.app/) <br>
 🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) <br>
+📍 [Targeting & Audiences](https://targeting-case-study.netlify.app/) <br>
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/)
 
 ### Brand Strategy
