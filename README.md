@@ -63,7 +63,8 @@ This repository contains my professional resume and supporting portfolio materia
 📣 [Digital & Social Creative](https://digital-and-social-ads.netlify.app/)
 
 ### Creative Projects
-🎮 [ECHO / SHIFT Game Design](https://echo-shift-experiment.netlify.app/)
+🎮 [ECHO / SHIFT - Game Design](https://echo-shift-experiment.netlify.app/) <br>
+🎬 [A Happy Little Mistake - Video Storytelling](https://happy-little-mistake.netlify.app/)
 
 ### Brand Guidelines
 🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
