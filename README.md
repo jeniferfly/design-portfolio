@@ -52,7 +52,7 @@ This repository contains my professional resume and supporting portfolio materia
 📌 [Pinterest Ads Manager Design](https://ads-manager-gallery.netlify.app/) <br>
 💬 [Connecting Hiring Principles](https://connecting-hiring-principles.netlify.app/) <br>
 🏗️ [Advertising Website Design](https://ads-website-redesign.netlify.app/) <br>
-🎬 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) <br>
+📐 [Netflix Prototype Design](https://obiwan-prototype-showcase.netlify.app/) <br>
 📍 [Targeting & Audiences](https://targeting-case-study.netlify.app/) <br>
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/)
 
@@ -64,13 +64,15 @@ This repository contains my professional resume and supporting portfolio materia
 
 ### Creative Projects
 🎮 [ECHO / SHIFT - Game Design](https://echo-shift-experiment.netlify.app/) <br>
-🎬 [A Happy Little Mistake - Video Storytelling](https://happy-little-mistake.netlify.app/)
+🪴 [Lifestyle & Home - Advertising](https://ai-lifestyle-gallery.netlify.app/) <br>
+🏔️ [The Next Line - Outdoor Brand](https://the-next-line.netlify.app/) <br>
+🎬 [A Happy Little Mistake - Storytelling](https://happy-little-mistake.netlify.app/)
 
 ### Brand Guidelines
 🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
 
 ### Website
-🌐 [Personal Website](https://jeniferszwejbka.com/) 
+🌐 [Personal Website](https://jeniferszwejbka.netlify.app) 
 
 ### Certifications
 🏅 [Google AI Fundamentals](https://google-ai-credential.netlify.app/)
