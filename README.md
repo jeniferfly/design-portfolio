@@ -75,6 +75,9 @@ This repository contains my professional resume and supporting portfolio materia
 ### Brand Guidelines
 🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
 
+### Creative Showcase
+🦋 [Behancce](https://www.behance.net/jeniferszwejbka)
+
 ### Website
 🌐 [Personal Website](https://jeniferszwejbka.netlify.app) 
 
