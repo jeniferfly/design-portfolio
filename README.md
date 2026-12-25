@@ -64,8 +64,12 @@ This repository contains my professional resume and supporting portfolio materia
 
 ### Creative Projects
 🎮 [ECHO / SHIFT - Game Design](https://echo-shift-experiment.netlify.app/) <br>
+🛡️ [SIGNAL - Digital Awareness](https://signal-digital-awareness.netlify.app/) <br>
 🪴 [Lifestyle & Home - Advertising](https://ai-lifestyle-gallery.netlify.app/) <br>
 🏔️ [The Next Line - Outdoor Brand](https://the-next-line.netlify.app/) <br>
+🔬 [UNSEEN - Beyond the Visible](https://unseen-beyond-the-visible.netlify.app/) <br>
+🕸️ [SYNAPSE - Human Imagination](https://synapse-imagination.netlify.app/) <br>
+🫧 [MORPH - Beyond the Interface](https://morph-beyond-the-interface.netlify.app/) <br>
 🎬 [A Happy Little Mistake - Storytelling](https://happy-little-mistake.netlify.app/)
 
 ### Brand Guidelines
