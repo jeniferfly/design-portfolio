@@ -47,7 +47,7 @@ This repository contains my professional resume and supporting portfolio materia
 🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
 
 ### Featured Case Studies
-🛜 [Cisco Certification Preparation](https://certification-preparation.netlify.app/) <br>
+🛜 [Cisco Network Certification Preparation](https://certification-preparation.netlify.app/) <br>
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
 🎨 [Pinterest Internal Brand System](https://design-case-study.netlify.app/) <br>
 📌 [Pinterest Ads Manager Design](https://ads-manager-gallery.netlify.app/) <br>
