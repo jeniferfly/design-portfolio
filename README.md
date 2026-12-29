@@ -70,7 +70,8 @@ This repository contains my professional resume and supporting portfolio materia
 🔬 [UNSEEN - Beyond the Visible](https://unseen-beyond-the-visible.netlify.app/) <br>
 🫧 [MORPH - Beyond the Interface](https://morph-beyond-the-interface.netlify.app/) <br>
 🕸️ [SYNAPSE - Human Imagination](https://synapse-imagination.netlify.app/) <br>
-🎬 [A Happy Little Mistake - Storytelling](https://happy-little-mistake.netlify.app/)
+🎬 [A Happy Little Mistake - Storytelling](https://happy-little-mistake.netlify.app/) <br>
+🛜 [Cisco Systems - Certification Preparation](https://certification-preparation.netlify.app/)
 
 ### Brand Guidelines
 🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
