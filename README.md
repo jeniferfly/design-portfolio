@@ -47,6 +47,7 @@ This repository contains my professional resume and supporting portfolio materia
 🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
 
 ### Featured Case Studies
+🛜 [Cisco Systems - Certification Preparation](https://certification-preparation.netlify.app/) <br>
 🧠 [AI Design & Creative Technology](https://ai-assisted-interactive.netlify.app/) <br>
 🎨 [Pinterest Internal Brand System](https://design-case-study.netlify.app/) <br>
 📌 [Pinterest Ads Manager Design](https://ads-manager-gallery.netlify.app/) <br>
@@ -70,8 +71,7 @@ This repository contains my professional resume and supporting portfolio materia
 🔬 [UNSEEN - Beyond the Visible](https://unseen-beyond-the-visible.netlify.app/) <br>
 🫧 [MORPH - Beyond the Interface](https://morph-beyond-the-interface.netlify.app/) <br>
 🕸️ [SYNAPSE - Human Imagination](https://synapse-imagination.netlify.app/) <br>
-🎬 [A Happy Little Mistake - Storytelling](https://happy-little-mistake.netlify.app/) <br>
-🛜 [Cisco Systems - Certification Preparation](https://certification-preparation.netlify.app/)
+🎬 [A Happy Little Mistake - Storytelling](https://happy-little-mistake.netlify.app/) 
 
 ### Brand Guidelines
 🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
