@@ -85,6 +85,9 @@ This repository contains my professional resume and supporting portfolio materia
 ### Certifications
 🏅 [Google AI Fundamentals](https://google-ai-credential.netlify.app/)
 
+### Résumé
+📄 [Professional Résumé](https://jeniferfly.com/resume)
+
 ## Get in Touch
 
 Interested in learning more about my work or connecting about a creative opportunity?<br> 
