@@ -37,6 +37,7 @@ This repository contains my professional resume and supporting portfolio materia
 🖥️ [Internal Websites Portfolio](https://internal-website-gallery.netlify.app/)
 
 ### Creative Studio
+⚙️ [Cisco Systems Interactive Labs](https://interactive-network-labs.netlify.app/) <br>
 🧬 [Creative Experiments & AI Lab](https://creative-studio-gallery.netlify.app/) <br>
 🖍️ [Illustration & Visual Storytelling](https://illustrations-gallery.netlify.app/) <br>
 💎 [Freelance & Independent Design](https://freelance-gallery.netlify.app/) <br>
@@ -45,6 +46,7 @@ This repository contains my professional resume and supporting portfolio materia
 📡 [Internal Communications](https://internal-communications.netlify.app/) <br>
 👥 [Leadership by Design](https://leadership-by-design.netlify.app/) <br>
 🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
+
 
 ### Featured Case Studies
 🛜 [Cisco Systems Certification Prep](https://certification-preparation.netlify.app/) <br>
