@@ -47,7 +47,7 @@ This repository contains my professional resume and supporting portfolio materia
 👥 [Leadership by Design](https://leadership-by-design.netlify.app/) <br>
 🧭 [UX & Product Design](https://ux-product-design-express.netlify.app/) 
 
-### Technical Communication & Information Design
+### Technical Information Design
 🔍 [Designing for Technical Clarity](https://designing-for-technical-clarity.netlify.app/)
   
 ### Featured Case Studies
