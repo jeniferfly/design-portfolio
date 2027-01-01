@@ -28,7 +28,7 @@ This repository contains my professional resume and supporting portfolio materia
 🖌️ [Graphic Design Portfolio](https://creative-design-gallery.netlify.app/)
 
 ### Interactive Portfolio
-🧩 [Interactive Design Portfolio](https://interactive-design-gallery.netlify.app/)
+🧩 [Interactive Design Portfolio](https://interactive-design-showcase.netlify.app/)
 
 ### Motion Graphics Portfolio
 ✨ [Motion Graphics Portfolio](https://motion-graphics-gallery.netlify.app/) 
